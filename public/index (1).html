@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project development study</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="page" class="page"></div>
+<div id="app" class="app" hidden>
+  <header>
+    <div class="top"><b>Project development</b><span id="part"></span></div>
+    <div id="canvas" aria-label="Progress"></div>
+  </header>
+  <div id="body">
+    <aside id="side" hidden></aside>
+    <section id="col">
+      <main id="chat"></main>
+      <footer>
+        <div id="timebar"><span></span></div>
+        <form id="composer" autocomplete="off">
+          <textarea id="input" rows="1" placeholder="Type your reply" disabled></textarea>
+          <button id="send" type="submit" disabled aria-label="Send">&#8593;</button>
+        </form>
+      </footer>
+    </section>
+  </div>
+</div>
+<div id="fsguard" hidden><div><p>Please return to full screen to continue.</p><button id="fsbtn" type="button">Go to full screen</button></div></div>
+<script src="markers.js"></script>
+<script src="app.js" type="module"></script>
+</body></html>
