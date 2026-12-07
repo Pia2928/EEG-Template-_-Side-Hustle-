@@ -1,0 +1,12 @@
+# Copy to .env and fill in. Never commit .env.
+ANTHROPIC_API_KEY=sk-ant-...
+CLAUDE_MODEL=claude-sonnet-5-5
+ADMIN_TOKEN=choose-a-long-random-string
+PORT=3000
+REST_SECONDS=30
+DATA_DIR=./data
+# Set MOCK_AI=1 to test without an API key (canned text instead of Claude)
+MOCK_AI=0
+THINK_SECONDS=60
+WORK_SECONDS=150
+BREAK_SECONDS=300
